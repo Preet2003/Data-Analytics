@@ -1,0 +1,8 @@
+python  -> dynamicaaly typed oop language made by guido van russom in 1991 (started work at 1989)
+	-> general purpose + oo programming language
+	-> interpreted and high level programming language
+	-> platform independent (debugging easy)
+	-> open source , big library support , possible to integrate other languages in python
+	-> used for data visualization and graphical representations , data analytics , ai , ml , web apps , databases handle
+	
+replit  -> very easy ,  
